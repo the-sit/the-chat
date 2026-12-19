@@ -1,3 +1,4 @@
+import { mediaUrl } from './assets';
 import type { AppState, Chat, Member, Message, Settings, Story } from './types';
 
 const MIN = 60_000;
@@ -235,7 +236,7 @@ const MESSAGES: Message[] = [
   msg('zawadi', 'you', 296, 'I have the component sheet ready.'),
   msg('zawadi', 'amani', 240, "Here's the shoot setup", {
     kind: 'image',
-    media: '/media/studio.jpg',
+    media: mediaUrl('studio.jpg'),
   }),
   msg('zawadi', 'zawadi', 236, 'This is the vibe.'),
   msg('zawadi', 'neema', 200, 'Sending updated specs tonight 🫶'),
@@ -244,7 +245,7 @@ const MESSAGES: Message[] = [
   // ── Amani ────────────────────────────────────────────────────────────────
   msg('amani', 'amani', 400, 'Caught the harbour at golden hour 🌅', {
     kind: 'image',
-    media: '/media/harbour.jpg',
+    media: mediaUrl('harbour.jpg'),
   }),
   msg('amani', 'amani', 398, 'No filter. Dar just does this.'),
   msg('amani', 'you', 360, 'Frame it. That is a print.'),
@@ -295,7 +296,7 @@ const STORIES: Story[] = [
     emoji: '🌷',
     items: [
       { id: 'st-neema-1', kind: 'text', text: 'Studio day. Headphones on, notifications off.', hue: 322, at: at(90) },
-      { id: 'st-neema-2', kind: 'photo', media: '/media/studio.jpg', caption: 'the glass era ✨', hue: 280, at: at(80) },
+      { id: 'st-neema-2', kind: 'photo', media: mediaUrl('studio.jpg'), caption: 'the glass era ✨', hue: 280, at: at(80) },
       { id: 'st-neema-3', kind: 'text', text: 'Shipping something soft and blurry next week.', hue: 200, at: at(70) },
     ],
   },
@@ -305,7 +306,7 @@ const STORIES: Story[] = [
     hue: 200,
     emoji: '🎧',
     items: [
-      { id: 'st-jabari-1', kind: 'photo', media: '/media/harbour.jpg', caption: 'Dar sunsets never miss 🌅', hue: 26, at: at(200) },
+      { id: 'st-jabari-1', kind: 'photo', media: mediaUrl('harbour.jpg'), caption: 'Dar sunsets never miss 🌅', hue: 26, at: at(200) },
       { id: 'st-jabari-2', kind: 'text', text: 'New track drops Friday. Bassline is a problem.', hue: 200, at: at(190) },
     ],
   },
@@ -315,8 +316,8 @@ const STORIES: Story[] = [
     hue: 26,
     emoji: '🌅',
     items: [
-      { id: 'st-amani-1', kind: 'photo', media: '/media/harbour.jpg', caption: 'golden hour, no filter', hue: 26, at: at(320) },
-      { id: 'st-amani-2', kind: 'photo', media: '/media/coffee.jpg', caption: 'and then coffee ☕', hue: 30, at: at(310) },
+      { id: 'st-amani-1', kind: 'photo', media: mediaUrl('harbour.jpg'), caption: 'golden hour, no filter', hue: 26, at: at(320) },
+      { id: 'st-amani-2', kind: 'photo', media: mediaUrl('coffee.jpg'), caption: 'and then coffee ☕', hue: 30, at: at(310) },
     ],
   },
   {

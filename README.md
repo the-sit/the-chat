@@ -6,6 +6,8 @@ The UI takes cues from three references supplied for this project: the floating 
 
 > Not affiliated with WhatsApp / Meta. Aura is an original design-first messenger.
 
+**Live demo: https://the-sit.github.io/the-chat/** — deployed from `main` with GitHub Pages.
+
 ---
 
 ## Quick start
@@ -13,8 +15,9 @@ The UI takes cues from three references supplied for this project: the floating 
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm run build    # type-check + production build
-npm run preview  # preview the production build
+npm run build       # type-check + production build
+npm run build:pages # production build for the /the-chat/ GitHub Pages path
+npm run preview     # preview the production build
 ```
 
 The app boots with seeded demo conversations so every screen is alive on first load. Everything is stored locally in `localStorage` — reset it any time from **Settings → Reset demo data**.
@@ -159,5 +162,9 @@ src/
 ## Notes & next steps
 
 This is a complete, self-contained front-end product demo. A real deployment would add authentication and a realtime backend (e.g. Supabase tables for profiles/chats/messages with row-level security and realtime subscriptions), push notifications, and media upload. The data layer is intentionally isolated in `src/lib/store.tsx` to make that swap straightforward.
+
+## Deployment
+
+`main` deploys automatically to GitHub Pages through [`.github/workflows/static.yml`](.github/workflows/static.yml). The workflow installs dependencies, type-checks, builds with `--base=/the-chat/`, writes an SPA fallback, and publishes `dist/` to the `github-pages` environment.
 
 If you would like, the next iteration can wire this UI to a Supabase project with real accounts, presence and live message sync.
