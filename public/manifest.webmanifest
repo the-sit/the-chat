@@ -1,0 +1,17 @@
+{
+  "name": "Aura — conversations in deep glass",
+  "short_name": "Aura",
+  "description": "A dark-first, glassmorphic messenger with deep blur.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070811",
+  "theme_color": "#070811",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
