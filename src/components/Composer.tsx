@@ -12,6 +12,7 @@ import {
   UserRound,
   X,
 } from 'lucide-react';
+import { mediaUrl } from '../lib/assets';
 import { useClickOutside } from '../lib/hooks';
 import { useStoreApi } from '../lib/store';
 import { durationLabel } from '../lib/time';
@@ -27,7 +28,7 @@ const EMOJIS = [
   '🎉', '🎧', '📸', '☕', '🍲', '🥁', '✈️', '💌',
 ];
 
-const PHOTOS = ['/media/harbour.jpg', '/media/studio.jpg', '/media/coffee.jpg', '/media/beach.jpg'];
+const PHOTOS = [mediaUrl('harbour.jpg'), mediaUrl('studio.jpg'), mediaUrl('coffee.jpg'), mediaUrl('beach.jpg')];
 
 interface ComposerProps {
   chat: Chat;
