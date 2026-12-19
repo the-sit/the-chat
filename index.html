@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#070811" />
+    <meta name="description" content="Aura — conversations in deep glass. A dark-first, glassmorphic messenger." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script>
+      // Apply the stored appearance before first paint to avoid a theme flash.
+      try {
+        var saved = JSON.parse(localStorage.getItem('aura.state.v1') || 'null');
+        if (saved && saved.settings) {
+          var mode = saved.settings.theme;
+          var prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = mode === 'light' || (mode === 'system' && prefersLight) ? 'light' : 'dark';
+          document.documentElement.dataset.theme = theme;
+          if (saved.settings.accent) document.documentElement.dataset.accent = saved.settings.accent;
+        }
+      } catch (error) {}
+    </script>
+    <title>Aura — conversations in deep glass</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

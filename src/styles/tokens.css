@@ -1,0 +1,144 @@
+/* ── Aura design tokens ─────────────────────────────────────────────────── */
+:root {
+  --font-ui: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Manrope Variable', 'Manrope', var(--font-ui);
+
+  --r-2xs: 8px;
+  --r-xs: 12px;
+  --r-sm: 16px;
+  --r-md: 20px;
+  --r-lg: 26px;
+  --r-xl: 34px;
+  --r-pill: 999px;
+
+  --ease-out: cubic-bezier(0.22, 0.68, 0, 1);
+  --ease-spring: cubic-bezier(0.34, 1.42, 0.5, 1);
+  --dur: 0.22s;
+
+  --glass-blur: 32px;
+  --glass-blur-strong: 51px;
+  --glass-alpha: 0.07;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  --acc-soft: color-mix(in oklab, var(--acc-1) 18%, transparent);
+  --acc-soft-2: color-mix(in oklab, var(--acc-2) 16%, transparent);
+  --acc-glow: color-mix(in oklab, var(--acc-2) 34%, transparent);
+  --acc-gradient: linear-gradient(128deg, var(--acc-1), var(--acc-2));
+
+  --wp-0: radial-gradient(90% 70% at 12% 0%, color-mix(in oklab, var(--acc-1) 27%, transparent), transparent 58%),
+    radial-gradient(85% 75% at 96% 100%, color-mix(in oklab, var(--acc-2) 31%, transparent), transparent 62%);
+  --wp-1: radial-gradient(85% 70% at 0% 16%, rgba(45, 212, 191, 0.27), transparent 58%),
+    radial-gradient(90% 80% at 100% 92%, rgba(56, 132, 255, 0.29), transparent 62%);
+  --wp-2: radial-gradient(85% 70% at 8% 8%, rgba(139, 92, 246, 0.31), transparent 58%),
+    radial-gradient(90% 82% at 92% 92%, rgba(244, 114, 182, 0.25), transparent 62%);
+  --wp-3: radial-gradient(85% 70% at 18% 0%, rgba(217, 70, 239, 0.25), transparent 58%),
+    radial-gradient(90% 80% at 100% 84%, rgba(79, 70, 229, 0.31), transparent 62%);
+  --wp-4: radial-gradient(85% 70% at 8% 10%, rgba(251, 146, 60, 0.27), transparent 58%),
+    radial-gradient(90% 80% at 94% 92%, rgba(244, 63, 94, 0.25), transparent 62%);
+  --wp-5: radial-gradient(90% 80% at 28% 8%, rgba(148, 163, 184, 0.23), transparent 58%),
+    radial-gradient(85% 74% at 100% 100%, rgba(100, 116, 139, 0.28), transparent 62%);
+}
+
+/* Accent palettes */
+:root[data-accent='aurora'] {
+  --acc-1: #2ce2f7;
+  --acc-2: #7b6aff;
+  --acc-ink: #04121c;
+}
+:root[data-accent='emerald'] {
+  --acc-1: #4ade9b;
+  --acc-2: #0d9488;
+  --acc-ink: #03140f;
+}
+:root[data-accent='sunset'] {
+  --acc-1: #ffb057;
+  --acc-2: #f43f5e;
+  --acc-ink: #210804;
+}
+:root[data-accent='rose'] {
+  --acc-1: #ff9bbb;
+  --acc-2: #b45cff;
+  --acc-ink: #250517;
+}
+:root[data-accent='ice'] {
+  --acc-1: #bae6fd;
+  --acc-2: #38bdf8;
+  --acc-ink: #061829;
+}
+:root[data-accent='violet'] {
+  --acc-1: #b197fc;
+  --acc-2: #6d28d9;
+  --acc-ink: #f6f1ff;
+}
+:root[data-accent='amber'] {
+  --acc-1: #fcd34d;
+  --acc-2: #f97316;
+  --acc-ink: #241303;
+}
+
+/* Dark — the native glow */
+:root,
+:root[data-theme='dark'] {
+  --bg: #05060e;
+  --bg-2: #0a0c18;
+  --shell-bg: rgba(8, 10, 20, 0.56);
+  --text: #f2f5ff;
+  --text-dim: rgba(226, 233, 255, 0.64);
+  --text-faint: rgba(226, 233, 255, 0.38);
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --glass-1: rgba(255, 255, 255, 0.045);
+  --glass-2: rgba(255, 255, 255, 0.09);
+  --glass-deep: rgba(13, 16, 30, 0.64);
+  --panel: rgba(13, 16, 30, 0.55);
+  --panel-soft: rgba(255, 255, 255, 0.055);
+  --panel-solid: #0b0e1a;
+  --incoming: rgba(255, 255, 255, 0.075);
+  --menu-bg: rgba(19, 23, 40, 0.92);
+  --presence-border: #0b0e1a;
+  --scrim: rgba(4, 6, 14, 0.58);
+  --shadow-window: 0 42px 130px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  --shadow-float: 0 20px 55px rgba(2, 4, 14, 0.4);
+  --inset-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.13);
+  --scroll-thumb: rgba(255, 255, 255, 0.16);
+  --danger: #ff647c;
+  --danger-soft: rgba(255, 100, 124, 0.14);
+  --ok: #34d399;
+  --warn: #fbbf24;
+  --bubble-in-border: rgba(255, 255, 255, 0.1);
+  --bubble-in-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  color-scheme: dark;
+}
+
+/* Light — softened glass */
+:root[data-theme='light'] {
+  --bg: #e8ecf9;
+  --bg-2: #f7f9ff;
+  --shell-bg: rgba(255, 255, 255, 0.5);
+  --text: #0b1224;
+  --text-dim: rgba(11, 18, 36, 0.64);
+  --text-faint: rgba(11, 18, 36, 0.42);
+  --line: rgba(12, 22, 50, 0.1);
+  --line-strong: rgba(12, 22, 50, 0.17);
+  --glass-1: rgba(255, 255, 255, 0.4);
+  --glass-2: rgba(255, 255, 255, 0.7);
+  --glass-deep: rgba(255, 255, 255, 0.74);
+  --panel: rgba(255, 255, 255, 0.52);
+  --panel-soft: rgba(12, 22, 50, 0.045);
+  --panel-solid: #ffffff;
+  --incoming: rgba(255, 255, 255, 0.75);
+  --menu-bg: rgba(255, 255, 255, 0.96);
+  --presence-border: #f4f6ff;
+  --scrim: rgba(240, 244, 255, 0.7);
+  --shadow-window: 0 42px 120px rgba(80, 100, 160, 0.28), 0 0 0 1px rgba(255, 255, 255, 0.6);
+  --shadow-float: 0 18px 44px rgba(90, 110, 170, 0.18);
+  --inset-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  --scroll-thumb: rgba(12, 22, 50, 0.18);
+  --danger: #e11d48;
+  --danger-soft: rgba(225, 29, 72, 0.1);
+  --ok: #059669;
+  --warn: #b45309;
+  --bubble-in-border: rgba(12, 22, 50, 0.08);
+  --bubble-in-shadow: 0 8px 24px rgba(90, 110, 170, 0.12);
+  color-scheme: light;
+}
