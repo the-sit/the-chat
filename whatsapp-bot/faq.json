@@ -1,0 +1,95 @@
+{
+  "fallback": "Hmm, I didn't catch that one. Try one of these:\n• HELP — what I can do\n• PRICE — our prices\n• HOURS — when we're open\n• LOCATION — where to find us\n• CONTACT — reach a human\n• ORDER — how to order",
+  "rules": [
+    {
+      "id": "help",
+      "priority": 10,
+      "patterns": ["help", "menu", "commands", "start", "what can you do", "msaada"],
+      "responses": [
+        "Here's what I can help with:\n• PRICE — our prices\n• HOURS — when we're open\n• LOCATION — where to find us\n• CONTACT — how to reach a human\n• ORDER — how to place an order\n\nJust type any of those."
+      ]
+    },
+    {
+      "id": "greeting",
+      "priority": 1,
+      "patterns": ["hi", "hello", "hey", "habari", "mambo", "niaje", "salam", "good morning", "good afternoon", "good evening"],
+      "responses": [
+        "Hey there! 👋 Welcome — send HELP to see what I can do.",
+        "Habari! 😊 Ask me about PRICE, HOURS, LOCATION or ORDER."
+      ]
+    },
+    {
+      "id": "price",
+      "priority": 5,
+      "patterns": ["price", "prices", "pricing", "bei", "cost", "costs", "how much", "gharama"],
+      "responses": [
+        "Our price list is on its way! In the meantime, tell me which service or product you're interested in and I'll quote you."
+      ]
+    },
+    {
+      "id": "hours",
+      "priority": 5,
+      "patterns": ["hours", "open", "opening", "time", "when are you open", "saani", "saa ngapi"],
+      "responses": [
+        "We're open Monday to Saturday, 8:00 – 18:00 (EAT). Sundays by appointment."
+      ]
+    },
+    {
+      "id": "location",
+      "priority": 5,
+      "patterns": ["location", "address", "where", "directions", "anwani", "wapi"],
+      "responses": [
+        "📍 Plot 42, Ali Hassan Mwinyi Road, Dar es Salaam. Tap here for directions: https://maps.google.com/?q=Ali+Hassan+Mwinyi+Road,+Dar+es+Salaam"
+      ]
+    },
+    {
+      "id": "contact",
+      "priority": 5,
+      "patterns": ["contact", "phone", "number", "call", "reach you", "simu", "simu yako"],
+      "responses": [
+        "📞 You can reach a human on +255 712 345 678 (call or WhatsApp), or reply AGENT and we'll pick up the chat."
+      ]
+    },
+    {
+      "id": "agent",
+      "priority": 8,
+      "patterns": ["agent", "human", "person", "support", "talk to someone", "nataka mtu"],
+      "responses": [
+        "Got it — a human will jump into this chat shortly. 🙌 (Average reply time: under 10 minutes during business hours.)"
+      ]
+    },
+    {
+      "id": "order",
+      "priority": 5,
+      "patterns": ["order", "buy", "purchase", "nataka", "nunua", "place an order"],
+      "responses": [
+        "Happy to take your order! 🛒 Just tell me:\n1. What you'd like\n2. Quantity\n3. Your delivery area\n\nWe'll confirm with payment details right away."
+      ]
+    },
+    {
+      "id": "payment",
+      "priority": 5,
+      "patterns": ["payment", "pay", "pesa", "mpesa", "tigo pesa", "airtel money", "transfer"],
+      "responses": [
+        "We accept M-Pesa, Tigo Pesa, Airtel Money and bank transfer. Once your order is confirmed we'll send the exact amount and paybill details."
+      ]
+    },
+    {
+      "id": "thanks",
+      "priority": 1,
+      "patterns": ["thanks", "thank you", "asante", "shukrani", "appreciate"],
+      "responses": [
+        "You're welcome! 😊 Anything else I can help with?",
+        "Karibu! 🙏 Ask me anything."
+      ]
+    },
+    {
+      "id": "bye",
+      "priority": 1,
+      "patterns": ["bye", "goodbye", "kwaheri", "see you", "later"],
+      "responses": [
+        "Kwaheri! 👋 Message us any time — I'm here 24/7."
+      ]
+    }
+  ]
+}
